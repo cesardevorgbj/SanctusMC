@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SanctusMC - RPG Survival</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--bg:#0c0c14;
+--card:#151522;
+--gold:#caa24d;
+--purple:#6d28d9;
+--purple-light:#8b5cf6;
+--text:#e5e5e5;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:var(--bg);
+color:var(--text);
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#0f0f18;
+border-bottom:1px solid rgba(255,255,255,0.05);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-family:'Cinzel',serif;
+font-size:22px;
+color:var(--gold);
+}
+
+nav a{
+color:#aaa;
+text-decoration:none;
+margin-left:25px;
+transition:0.2s;
+font-weight:600;
+}
+
+nav a:hover{
+color:white;
+}
+
+.discord-btn{
+background:var(--purple);
+padding:8px 18px;
+border-radius:6px;
+color:white !important;
+}
+
+.discord-btn:hover{
+background:var(--purple-light);
+}
+
+.hero{
+text-align:center;
+padding:120px 8%;
+background:radial-gradient(circle at top, rgba(109,40,217,0.25), transparent 60%);
+}
+
+.hero h1{
+font-family:'Cinzel',serif;
+font-size:65px;
+color:var(--gold);
+}
+
+.hero p{
+margin-top:20px;
+font-size:18px;
+color:#bbb;
+}
+
+.ip-box{
+margin-top:30px;
+display:inline-flex;
+background:var(--card);
+padding:12px 20px;
+border-radius:8px;
+align-items:center;
+gap:15px;
+border:1px solid rgba(255,255,255,0.05);
+}
+
+.copy-btn{
+background:var(--gold);
+border:none;
+padding:8px 15px;
+border-radius:5px;
+cursor:pointer;
+font-weight:600;
+}
+
+.section{
+padding:100px 8%;
+text-align:center;
+}
+
+.section h2{
+font-family:'Cinzel',serif;
+font-size:40px;
+color:var(--gold);
+margin-bottom:50px;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+}
+
+.card{
+background:var(--card);
+padding:35px;
+border-radius:12px;
+width:300px;
+border:1px solid rgba(255,255,255,0.05);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 25px rgba(202,162,77,0.2);
+}
+
+.card h3{
+color:var(--gold);
+margin-bottom:15px;
+}
+
+.pack{
+background:#1b1b2b;
+}
+
+footer{
+padding:40px;
+text-align:center;
+background:#0f0f18;
+color:#777;
+font-size:14px;
+border-top:1px solid rgba(255,255,255,0.05);
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">SanctusMC</div>
+<div>
+<a href="#sobre">Sobre</a>
+<a href="#eventos">Eventos</a>
+<a href="#packs">Packs</a>
+<a href="#regras">Regras</a>
+<a href="#equipe">Equipe</a>
+<a href="https://discord.gg/4PrMDbyRz5" target="_blank" class="discord-btn">Discord</a>
+</div>
+</nav>
+
+<section class="hero">
+<h1>SanctusMC</h1>
+<p>RPG • Survival • Semi Anarquia<br>Eventos todos os domingos</p>
+
+<div class="ip-box">
+<span id="ip">santucsmc.progamer.me</span>
+<button class="copy-btn" onclick="copyIP()">Copiar IP</button>
+<br>
+<br>
+<span id="ip">45478</span>
+<button class="copy-btn" onclick="copyIP()">Copiar porta</button>
+</div>
+</section>
+
+<section class="section" id="sobre">
+<h2>Sobre o Servidor</h2>
+<p style="max-width:800px;margin:auto;">
+SanctusMC é um servidor RPG Survival com elementos de semi anarquia.
+Explore, lute, evolua suas habilidades e construa sua própria história.
+Aqui você encontra liberdade com propósito.
+</p>
+</section>
+
+<section class="section" id="eventos">
+<h2>Eventos Semanais</h2>
+<div class="cards">
+<div class="card">
+<h3>Domingo Sagrado</h3>
+<p>Santa Missa.</p>
+</div>
+<div class="card">
+<h3>Drop de items</h3>
+<p>Drops de items raros serão dados aos players na zona de drop.</p>
+</div>
+<div class="card">
+<h3>Exploração</h3>
+<p>Desafios e missões pelo mapa.</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="packs">
+<h2>Packs & Benefícios</h2>
+<div class="cards">
+<div class="card pack">
+<h3>Pack Iniciante</h3>
+<p>Kits básicos + vantagens simples.</p>
+</div>
+<div class="card pack">
+<h3>Pack Guerreiro</h3>
+<p>Full diamante + elytra.</p>
+</div>
+<div class="card pack">
+<h3>Pack Sagrado</h3>
+<p>Benefícios premium + destaque no servidor + full netherite.</p>
+</div>
+</div>
+<p>As compras estão disponíveis apenas no</p><a href="https://discord.gg/4PrMDbyRz5" >discord!</a>
+</section> 
+
+<section class="section" id="regras">
+<h2>Regras</h2>
+<p style="max-width:800px;margin:auto;">
+1. Respeito acima de tudo.<br>
+2. Hack é proibido.<br>
+3. Semi anarquia não significa caos total.<br>
+4. Staff tem decisão final.
+</p>
+</section>
+
+<section class="section" id="equipe">
+<h2>Equipe</h2>
+<div class="cards">
+<div class="card">
+<h3>Fundador</h3>
+<p>DOG SPACE160</p>
+</div>
+<div class="card">
+<h3>Administradores</h3>
+<p>Equipe SanctusMC</p>
+</div>
+</div>
+</section>
+
+<footer>
+© 2026 SanctusMC - Todos os direitos reservados
+</footer>
+
+<script>
+function copyIP(){
+var copyText = document.getElementById("ip").innerText;
+navigator.clipboard.writeText(copyText);
+alert("IP copiado: " + copyText);
+}
+</script>
+
+</body>
+</html>
